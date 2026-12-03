@@ -5,9 +5,10 @@ A plugin that provides a separate chat for the server team.
 - /teamchat command
 - [MiniMessage](https://docs.advntr.dev/minimessage/format.html)
 - [MiniPlaceholders](https://modrinth.com/plugin/miniplaceholders) support for Paper and Velocity
+- [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) support for Bukkit and Paper (e. g. ``<papi:player_x>``)
 
 ## Requirements
-- Java 17+
+- Java 21+
 
 ## Default configuration
 
